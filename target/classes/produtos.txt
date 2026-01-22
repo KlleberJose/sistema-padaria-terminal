@@ -1,0 +1,5 @@
+1,"Pão Carioquinha",10
+2,"Pão Doce de Coco",5.20
+3,"Pão Doce c/ Goiabinha",6.30
+4,"Pão Sovado",4.20
+5,"Pão Massa Fina",4.10
